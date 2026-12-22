@@ -20,6 +20,14 @@ The imported code is fixed at Magpie commit [1e174f8f9f613a920203a4658d259456fca
 
 Native libraries and JavaScript packages are trusted code with the user's privileges. A revision or checksum identifies code; it does not sandbox it. New installations start disabled. Import explicitly preserves the enabled state of the user's existing plugins.
 
+## Install on Arch Linux
+
+Install [zcalld-compat from the AUR](https://aur.archlinux.org/packages/zcalld-compat) to add the optional compatibility helpers to your zcalld setup:
+
+```sh
+yay -S zcalld-compat
+```
+
 ## Build
 
 The compatibility worker is built separately from the Rust gateway.
